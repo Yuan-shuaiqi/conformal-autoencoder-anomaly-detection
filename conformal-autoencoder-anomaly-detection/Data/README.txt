@@ -1,0 +1,2 @@
+The provided dataset is derived from the study "Laso, P. M., Brosset, D., & Puentes, J. (2017). Dataset of anomalies and malicious acts in a cyber-physical subsystem. Data in Brief, 14, 186-191." 
+This dataset includes anomalies and malicious acts identified within a cyber-physical subsystem and has been sampled to align with the required time steps for analysis.
